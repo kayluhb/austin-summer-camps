@@ -1,0 +1,11 @@
+allowBuilds:
+  esbuild: true
+  workerd: true
+minimumReleaseAge: 0
+overrides:
+  baseline-browser-mapping@>=2.0.0 <2.11.0: ^2.11.0
+  browserslist@<=4.28.6: ^4.28.7
+  compression@<1.8.2: ^1.8.2
+  morgan@<1.12.1: ^1.12.1
+  source-map-js@>=1.0.0 <1.2.2: ^1.2.2
+  ws@>=8.0.0 <8.23.0: ^8.23.0
