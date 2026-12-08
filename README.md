@@ -7,7 +7,7 @@ An interactive map and filterable directory of summer camps in the Austin, TX ar
 - [React Router v7](https://reactrouter.com/) (SSR)
 - [Mapbox GL](https://docs.mapbox.com/mapbox-gl-js/) via react-map-gl
 - [Tailwind CSS v4](https://tailwindcss.com/)
-- [Cloudflare Workers](https://developers.cloudflare.com/workers/) for deployment
+- [Cloudflare Workers](https://developers.cloudflare.com/workers/) for deployment (`cloudflare.config.ts`, deployed with the [`cf` CLI](https://developers.cloudflare.com/cf/))
 - [Biome](https://biomejs.dev/) for linting and formatting
 
 ## Getting Started
@@ -54,10 +54,10 @@ Set the `MAPBOX_TOKEN` secret in your Cloudflare dashboard or via Wrangler:
 wrangler secret put MAPBOX_TOKEN
 ```
 
-Then deploy:
+Then deploy with the `cf` CLI. Run `cf auth login` once first; cf doesn't reuse the Wrangler login.
 
 ```bash
-pnpm deploy
+pnpm run deploy
 ```
 
 ### Docker
